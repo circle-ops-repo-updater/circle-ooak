@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/circlefin/circle-ooak/compare/v0.1.0...v0.1.1) (2025-11-05)
+
+
+### Miscellaneous Chores
+
+* **stepsecurity:** apply security best practices ([#20](https://github.com/circlefin/circle-ooak/issues/20)) ([d69708f](https://github.com/circlefin/circle-ooak/commit/d69708f7229299165e0ce68572827789b5be71c0))
+
 ## 0.1.0 (2025-09-08)
 
 
